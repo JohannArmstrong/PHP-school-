@@ -1,0 +1,6 @@
+{
+    "require": {
+        "guzzlehttp/guzzle": "~6.5",
+        "simpletest/simpletest": "^1.2"
+    }
+}
